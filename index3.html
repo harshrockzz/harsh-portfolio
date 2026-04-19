@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Harsh Mishra | SAP BASIS & HANA Consultant</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=72:wght@300;400;700&family=Roboto:wght@400;700&display=swap');
+        body { font-family: '72', 'Roboto', sans-serif; background-color: #0a192f; color: white; scroll-behavior: smooth; }
+        .sap-gradient { background: linear-gradient(to bottom, rgba(0, 143, 211, 0.1) 0%, rgba(10, 25, 47, 1) 100%); }
+        .hero-bg { 
+            background: linear-gradient(rgba(10, 25, 47, 0.85), rgba(10, 25, 47, 0.85)), url('https://www.sap.com/dam/application/shared/photos/backgrounds/abstract-circuit-board-blue.jpg/jcr:content/renditions/cq5dam.web.1280.1280.jpeg'); 
+            background-size: cover; background-position: center; 
+        }
+        .sap-watermark { position: absolute; top: 10%; right: 5%; opacity: 0.05; width: 300px; pointer-events: none; }
+        
+        #mobile-menu { display: none; transition: all 0.3s ease; }
+        #mobile-menu.active { display: block; }
+    </style>
+</head>
+<body class="overflow-x-hidden">
+
+    <nav class="fixed top-0 w-full z-50 bg-[#0a192f] border-b border-white/10 px-6 py-4">
+        <div class="max-w-6xl mx-auto flex items-center justify-between">
+            <div class="flex items-center space-x-4">
+                <img src="https://upload.wikimedia.org/wikipedia/commons/5/59/SAP_2011_logo.svg" alt="SAP Logo" class="h-6">
+                <span class="text-white font-bold text-lg tracking-tight">Harsh Mishra</span>
+            </div>
+            
+            <div class="hidden lg:flex space-x-8 text-sm font-medium">
+                <a href="#home" class="hover:text-[#008FD3] transition">Home</a>
+                <a href="#summary" class="hover:text-[#008FD3] transition">Summary</a>
+                <a href="#experience" class="hover:text-[#008FD3] transition">Experience</a>
+                <a href="#skills" class="hover:text-[#008FD3] transition">Skills</a>
+                <a href="#certifications" class="hover:text-[#008FD3] transition">Certifications</a>
+            </div>
+
+            <button onclick="toggleMenu()" class="lg:hidden text-white text-2xl">
+                <i class="fas fa-bars"></i>
+            </button>
+        </div>
+
+        <div id="mobile-menu" class="lg:hidden bg-[#0a192f] border-t border-white/10 mt-4 space-y-4 pb-4 px-2">
+            <a href="#home" onclick="toggleMenu()" class="block py-2 hover:bg-white/5 px-4 rounded">Home</a>
+            <a href="#summary" onclick="toggleMenu()" class="block py-2 hover:bg-white/5 px-4 rounded">Summary</a>
+            <a href="#experience" onclick="toggleMenu()" class="block py-2 hover:bg-white/5 px-4 rounded">Experience</a>
+            <a href="#skills" onclick="toggleMenu()" class="block py-2 hover:bg-white/5 px-4 rounded">Skills</a>
+            <a href="#certifications" onclick="toggleMenu()" class="block py-2 hover:bg-white/5 px-4 rounded">Certifications</a>
+        </div>
+    </nav>
+
+    <header id="home" class="hero-bg min-h-screen relative flex flex-col justify-center px-6 md:px-12 overflow-hidden">
+        <img src="https://upload.wikimedia.org/wikipedia/commons/5/59/SAP_2011_logo.svg" alt="" class="sap-watermark">
+        <div class="max-w-4xl mt-24 relative z-10">
+            <div class="mb-6">
+                <span class="bg-[#F0AB00] text-black font-bold px-3 py-1 text-xs uppercase rounded inline-block mb-2">S/4HANA Certified</span>
+                <p class="text-[#008FD3] font-bold text-sm">SAP BASIS and HANA Consultant</p>
+            </div>
+            <h1 class="text-4xl md:text-5xl lg:text-6xl font-bold mb-6 leading-tight text-white uppercase">
+                SAP BASIS<br><span class="text-[#008FD3]">& HANA CONSULTANT</span>
+            </h1>
+            <p class="text-base md:text-lg text-gray-300 mb-10 max-w-2xl leading-relaxed">
+                Consultant with 2.6+ years of experience in system administration, kernel upgrades, and patch deployment at Accenture.
+            </p>
+            
+            <div class="flex flex-col sm:flex-row gap-4">
+                <a href="mailto:harsh.h.mishra93@gmail.com" class="w-full sm:w-auto bg-[#008FD3] text-white px-6 py-3 rounded-md flex items-center justify-center font-bold hover:bg-[#0071a8] transition text-sm">
+                    <i class="fas fa-envelope mr-2"></i> Connect via Email
+                </a>
+                <a href="https://www.linkedin.com/in/harsh-mishra-b14335192" target="_blank" class="w-full sm:w-auto bg-transparent border-2 border-white/20 text-white px-6 py-3 rounded-md flex items-center justify-center font-bold hover:bg-white/10 transition text-sm">
+                    <i class="fab fa-linkedin mr-2"></i> LinkedIn Profile
+                </a>
+            </div>
+        </div>
+        <div class="absolute bottom-0 left-0 w-full h-32 sap-gradient"></div>
+    </header>
+
+    <section id="summary" class="px-6 md:px-12 py-20 bg-[#0a192f]">
+        <div class="max-w-5xl mx-auto">
+            <h2 class="text-2xl font-bold mb-8 text-[#008FD3] uppercase tracking-widest border-b border-white/10 pb-4">Professional Summary</h2>
+            <div class="bg-white/5 p-6 rounded-xl border border-white/10">
+                <p class="text-gray-200 text-lg leading-relaxed">
+                    SAP BASIS and HANA Consultant with 2.6+ years of experience in system administration, kernel upgrades, patch deployment, and client communication. Skilled in user management, access control, and transport management across SUSE Linux environments.
+                </p>
+            </div>
+        </div>
+    </section>
+
+    <section id="experience" class="px-6 md:px-12 py-20 bg-[#0c1e3a]">
+        <div class="max-w-5xl mx-auto">
+            <h2 class="text-2xl font-bold mb-10 text-[#008FD3] uppercase tracking-widest border-b border-white/10 pb-4 text-center md:text-left">Experience</h2>
+            <div class="bg-[#0a192f] rounded-2xl border border-white/10 overflow-hidden shadow-2xl">
+                <div class="p-6 md:p-8 bg-[#008FD3]/10 border-b border-white/10 flex flex-col md:flex-row justify-between items-start">
+                    <div>
+                        <h3 class="text-2xl md:text-3xl font-bold">Accenture Solutions Pvt Ltd</h3>
+                        <p class="text-[#F0AB00] font-bold text-lg mt-1 uppercase tracking-wider">SAP BASIS Consultant</p>
+                    </div>
+                    <div class="text-right mt-4 md:mt-0">
+                        <span class="bg-white/10 px-4 py-2 rounded text-sm font-bold">Oct 2023 - Present</span>
+                    </div>
+                </div>
+                <div class="p-6 md:p-8 space-y-6">
+                    <ul class="space-y-3 text-sm text-gray-300">
+                        <li class="flex items-start gap-3"><i class="fas fa-check text-[#008FD3] mt-1"></i> Recently Executed SAP S/4HANA 2023 FPS03 upgrade.</li>
+                        <li class="flex items-start gap-3"><i class="fas fa-check text-[#008FD3] mt-1"></i> Executed system refreshes using SAP Landscape Management (LaMa).</li>
+                        <li class="flex items-start gap-3"><i class="fas fa-check text-[#008FD3] mt-1"></i> Managed SAP HANA licenses and backup operations.</li>
+                        <li class="flex items-start gap-3"><i class="fas fa-check text-[#008FD3] mt-1"></i> Executed kernel updates and applied patches using SPAM and SAINT.</li>
+                        <li class="flex items-start gap-3"><i class="fas fa-check text-[#008FD3] mt-1"></i> Handled user lifecycle activities and transport workflows efficiently.</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="skills" class="px-6 md:px-12 py-20 bg-[#0a192f]">
+        <div class="max-w-5xl mx-auto">
+            <h2 class="text-2xl font-bold mb-10 text-[#008FD3] uppercase tracking-widest border-b border-white/10 pb-4 text-center md:text-left">Technical Skills</h2>
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+                <div class="bg-white/5 p-6 rounded-xl border border-white/10">
+                    <h3 class="text-lg font-bold mb-4 text-[#F0AB00]">SAP BASIS</h3>
+                    <ul class="text-gray-400 text-sm space-y-2">
+                        <li>• Kernel upgrade</li>
+                        <li>• Patching (SPAM/SAINT)</li>
+                        <li>• System Refresh (LAMA)</li>
+                        <li>• S/4HANA FPS upgrades</li>
+                        <li>• SAP Start/Stop</li>
+                    </ul>
+                </div>
+                <div class="bg-white/5 p-6 rounded-xl border border-white/10">
+                    <h3 class="text-lg font-bold mb-4 text-[#008FD3]">Administration</h3>
+                    <ul class="text-gray-400 text-sm space-y-2">
+                        <li>• User Management</li>
+                        <li>• Background Jobs</li>
+                        <li>• System Monitoring</li>
+                        <li>• HANA License Management</li>
+                        <li>• Backup Operations</li>
+                    </ul>
+                </div>
+                <div class="bg-white/5 p-6 rounded-xl border border-white/10">
+                    <h3 class="text-lg font-bold mb-4 text-white">Integration</h3>
+                    <ul class="text-gray-400 text-sm space-y-2">
+                        <li>• RFC Troubleshooting</li>
+                        <li>• IDoc Handling</li>
+                        <li>• ActiveControl</li>
+                        <li>• Solution Manager</li>
+                        <li>• SUSE Linux Operations</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="certifications" class="px-6 md:px-12 py-20 bg-[#0c1e3a]">
+        <div class="max-w-5xl mx-auto">
+            <h2 class="text-2xl font-bold mb-10 text-[#008FD3] uppercase tracking-widest border-b border-white/10 pb-4 text-center md:text-left">Certifications</h2>
+            <div class="bg-white/5 p-6 md:p-10 rounded-xl border border-[#008FD3]/30 flex flex-col md:flex-row items-center gap-6">
+                <div class="text-6xl text-[#F0AB00]"><i class="fas fa-award"></i></div>
+                <div class="text-center md:text-left">
+                    <h3 class="text-xl md:text-2xl font-bold text-white">SAP Certified Associate</h3>
+                    <p class="text-lg text-[#008FD3] font-semibold">SAP S/4HANA System Administration (C_TADM 23)</p>
+                    <p class="text-gray-400 text-sm mt-2">Issued: August 2025</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer class="py-12 px-6 border-t border-white/10 text-center bg-[#0a192f]">
+        <div class="mb-6">
+            <p class="text-[#008FD3] font-bold text-lg"><i class="fas fa-phone-alt mr-2"></i> +91 92369 29878</p>
+            <p class="text-gray-500 text-sm">Lucknow, Uttar Pradesh, India</p>
+        </div>
+        <div class="flex justify-center space-x-6 mb-8 text-xl">
+            <a href="mailto:harsh.h.mishra93@gmail.com" class="text-gray-500 hover:text-[#008FD3] transition"><i class="fas fa-envelope"></i></a>
+            <a href="https://www.linkedin.com/in/harsh-mishra-b14335192" target="_blank" class="text-gray-500 hover:text-[#008FD3] transition"><i class="fab fa-linkedin"></i></a>
+        </div>
+        <p class="text-xs text-gray-600 uppercase tracking-widest">© 2026 Harsh Mishra | SAP Consultant</p>
+    </footer>
+
+    <script>
+        function toggleMenu() {
+            const menu = document.getElementById('mobile-menu');
+            menu.classList.toggle('active');
+        }
+    </script>
+</body>
+</html>
